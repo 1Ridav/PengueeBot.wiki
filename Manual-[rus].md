@@ -100,8 +100,8 @@ Action - объект позволяет использовать функцио
 |`findClick(String fragment_name)`|`True/False` | `Ищет первое совпадение фрагмента на скриншоте экрана и кликает по найденному фрагменту` | Да|
 |`findPos(String fragment_name)`|`MatrixPosition/NULL` | `Ищет первое совпадение фрагмента на скриншоте экрана и возвращает координаты совпадения` | Да|
 |`findPos(String fragment_name, String mp_name)`|`MatrixPosition/NULL` | `Ищет первое совпадение фрагмента на скриншоте экрана, при нахождении совпадения изменяет название позиции на указанное` | Да|
-|`findAllPos(String fragment_name)`|`MatrixPosition[]/NULL` | `` | Нет|
-|`findAllPos(String fragment_name, String mp_name)`|`MatrixPosition[]/NULL` | `` | Нет|
+|`findAllPos(String fragment_name)`|`MatrixPosition[]/NULL` | `Ищет все совпадения фрагмента на скриншоте экрана, при нахождении возвращает список позиций` | Нет|
+|`findAllPos(String fragment_name, String mp_name)`|`MatrixPosition[]/NULL` | `Ищет все совпадения фрагмента на скриншоте экрана, при нахождении возвращает список позиций, при нахождении совпадений изменяет название позиций на указанное` | Нет|
 |`recentPos()`|`MatrixPosition/NULL` | `Возвращает позицию последнего найденного фрагмента функциями find, findPos, findClick, findMove` ||
 |`searchRect()`|| `Сбрасывает ограничение региона поиска фрагментов` | Да|
 |`searchRect(Integer x1, Integer y1, Integer x2, Integer y2)`|| `Устанавливает ограничение региона поиска фрагментов x1 y1 левый верхний угол, x2 y2 правый нижний угол прямоугольника` | Да|
