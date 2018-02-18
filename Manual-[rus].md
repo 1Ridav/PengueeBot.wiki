@@ -109,6 +109,9 @@ Action - объект позволяет использовать функцио
 |`getKeyboardDelay()`| | `Возвращает стандартную задержку клавиш клавиатуры` |
 |`setKeyboardDelay(Integer ms)`| | `Изменяет стандартную задержку клавиш клавиатуры` |
 
+[Ссылка](https://docs.oracle.com/javase/7/docs/api/java/awt/event/KeyEvent.html) на маски клавиш клавиатуры
+[Ссылка](https://docs.oracle.com/javase/7/docs/api/java/awt/event/InputEvent.html) на маски клавиш мыши
+
 # grab
 
 |Метод/функция     |  Возвращает 		  | Описание|
