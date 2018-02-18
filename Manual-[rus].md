@@ -110,6 +110,7 @@ Action - объект позволяет использовать функцио
 |`setKeyboardDelay(Integer ms)`| | `Изменяет стандартную задержку клавиш клавиатуры` |
 
 [Ссылка](https://docs.oracle.com/javase/7/docs/api/java/awt/event/KeyEvent.html) на маски клавиш клавиатуры
+
 [Ссылка](https://docs.oracle.com/javase/7/docs/api/java/awt/event/InputEvent.html) на маски клавиш мыши
 
 # grab
