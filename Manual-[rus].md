@@ -69,6 +69,7 @@ Action - объект позволяет использовать функцио
 |Метод/функция |  Возвращает 		| Описание|
  ----------------- | ---------------------------- | ------------------
 |`Action()`| | `Конструктор объекта` |
+|`getVersion()`| `String`| `Возвращает текущую версию ядра` |
 
 # mouse
 > 
@@ -134,11 +135,17 @@ Action - объект позволяет использовать функцио
 |`findPos(String fragment_name, String mp_name)`|`MatrixPosition/NULL` | `Ищет первое совпадение фрагмента на скриншоте экрана, при нахождении совпадения изменяет название позиции на указанное` | Да|
 |`findAllPos(String fragment_name)`|`MatrixPosition[]/NULL` | `Ищет все совпадения фрагмента на скриншоте экрана, при нахождении возвращает список позиций` | Нет|
 |`findAllPos(String fragment_name, String mp_name)`|`MatrixPosition[]/NULL` | `Ищет все совпадения фрагмента на скриншоте экрана, при нахождении возвращает список позиций, при нахождении совпадений изменяет название позиций на указанное` | Нет|
+|`waitFor(String fragment_name, Integer time_milliseconds)`|`True/False` | `Дожидается появления фрагмента, автоматически обновляет скриншот и снова ищет в течение указанного времени в миллисекундах` | Да|
+|`waitFor(String fragment_name, Integer time_milliseconds, Integer delay)`|`True/False` | `Дожидается появления фрагмента, автоматически обновляет скриншот и снова ищет в течение указанного времени в миллисекундах. Делает перерывы между поисками` | Да|
+|`waitFor(String fragment_name, Integer time_milliseconds, Integer delay, MatrixPosition p1, MatrixPosition p2)`|`True/False` | `Дожидается появления фрагмента в указанном регионе, автоматически обновляет скриншот и снова ищет в течение указанного времени в миллисекундах. Делает перерывы между поисками` | Да|
+|`waitFor(String fragment_name, Integer time_milliseconds, Integer delay, Integer x1, Integer y1, Integer x2, Integer y2)`|`True/False` | `Дожидается появления фрагмента в указанном регионе, автоматически обновляет скриншот и снова ищет в течение указанного времени в миллисекундах. Делает перерывы между поисками` | Да|
+|`waitFor(String fragment_name, Integer time_milliseconds, Integer delay, MatrixPosition p1, Integer width, Integer height)`|`True/False` | `Дожидается появления фрагмента в указанном регионе, автоматически обновляет скриншот и снова ищет в течение указанного времени в миллисекундах. Делает перерывы между поисками` | Да|
 |`recentPos()`|`MatrixPosition/NULL` | `Возвращает позицию последнего найденного фрагмента функциями find, findPos, findClick, findMove` ||
 |`searchRect()`|| `Сбрасывает ограничение региона поиска фрагментов` | Да|
 |`searchRect(Integer x1, Integer y1, Integer x2, Integer y2)`|| `Устанавливает ограничение региона поиска фрагментов x1 y1 левый верхний угол, x2 y2 правый нижний угол прямоугольника` | Да|
 |`searchRect(MatrixPosition pos1, Integer width, Integer height)`|| `Устанавливает ограничение региона поиска фрагментов pos1 левый верхний угол, width height ширина и высота прямоугольника` | Да|
 |`searchRect(MatrixPosition pos1, MatrixPosition pos2)`|| `Устанавливает ограничение региона поиска фрагментов pos1 левый верхний угол, pos2 правый нижний угол прямоугольника` | Да|
+|`getSearchRect()`|`MatrixPosition []`| `Возвращает pos1 и pos2 региона поиска, которые задаются через searchRect` | |
 
 # image
 
