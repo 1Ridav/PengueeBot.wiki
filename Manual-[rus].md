@@ -70,6 +70,8 @@ Action - объект позволяет использовать функцио
 |`add(MatrixPosition object)`|`new MatrixPosition`|`Изменяет значения x и y позиции суммируя с  переданными из другого объекта позиции. Возвращает ссылку на новый объект. Используется в относительных координатах`
 |`sub(Integer x, Integer y)`| `new MatrixPosition` | `Изменяет значения x и y позиции вычитая   переданные. Возвращает ссылку на новый объект. Используется в относительных координатах`
 |`sub(MatrixPosition object)`| `new MatrixPosition` | `Изменяет значения x и y позиции вычитая переданные из другого объекта позиции. Возвращает ссылку на новый объект. Используется в относительных координатах`
+|`relative(Integer x, Integer y)`|`new MatrixPosition`| `То же самое, что и add(Integer x, Integer y)`
+|`relative(MatrixPosition object)`|`new MatrixPosition`|`То же самое, что и add(MatrixPosition object)`
 |`setName(String name)`| `self` | `Изменяет название позиции`
 |`equals(MatrixPosition object)`| `True/False` | `Проверяет имеют ли обе позиции те же названия и значения x и y`
 
@@ -94,6 +96,7 @@ Action - объект позволяет использовать функцио
 |`mousePress(Integer button_mask)`| | `Зажимает указанную кнопку мыши` |
 |`mouseRelease(Integer button_mask)`| | `Отжимает указанную кнопку мыши` |
 |`mouseClick(Integer x, Integer y)`| | `Клик левой кнопкой мыши на координаты` |
+|`mouseRightClick(Integer x, Integer y)`| | `Клик правой кнопкой мыши на координаты` |
 |`mouseClick(Integer x, Integer y, Integer button_mask)`| | `Клик указанной кнопкой мыши на координаты, кнопка указывается через маску` |
 |`mouseClick(Integer x, Integer y, Integer button_mask, Integer sleep)`| | `Клик указанной кнопкой мыши на координаты, кнопка указывается через маску, указывается задержка перед отжатием кнопки мыши` |
 |`mouseClick(MatrixPosition object)`| | `Клик левой кнопкой мыши на координаты из объекта позиции` |
@@ -101,7 +104,8 @@ Action - объект позволяет использовать функцио
 |`mouseClick(MatrixPosition object, Integer button_mask, Integer sleep)`| | `Клик указанной кнопкой мыши на координаты из объекта позиции, кнопка указывается через маску, указывается задержка перед отжатием кнопки мыши` |
 |`mouseDragDrop(Integer button_mask, Integer x1, Integer y1, Integer x2, Integer y2)`| | `Drag&Drop перетаскивание при помощи указанной кнопки мыши из координат x1 y1 в координаты x2 y2` |
 |`mouseDragDrop(Integer button_mask, MatrixPosition pos1, MatrixPosition pos2)`| | `Drag&Drop перетаскивание при помощи указанной кнопки мыши из координат объекта pos1 в координаты объекта pos2` |
-|`getMouseDelay()`| | `Возвращает стандартную задержку кликов мыши` |
+|`mouseWheel(Integer)`| | `Скролл колёсиком мыши` |
+|`getMouseDelay()`| `Integer`| `Возвращает стандартную задержку кликов мыши` |
 |`setMouseDelay(Integer ms)`| | `Изменяет стандартную задержку кликов мыши` |
 
 # keyboard
@@ -118,7 +122,7 @@ Action - объект позволяет использовать функцио
 |`keyClick(Integer ...)`| | `Клик указанными клавишами на клавиатуре, клавиши указываются через маску` |
 |`keyClick(Integer [])`| | `Клик указанными клавишами на клавиатуре, клавиши указываются через маску` |
 |`print(String str)`| | `copy paste из буфера обмена в поле ввода` |
-|`getKeyboardDelay()`| | `Возвращает стандартную задержку клавиш клавиатуры` |
+|`getKeyboardDelay()`| `Integer`| `Возвращает стандартную задержку клавиш клавиатуры` |
 |`setKeyboardDelay(Integer ms)`| | `Изменяет стандартную задержку клавиш клавиатуры` |
 
 [Ссылка](https://docs.oracle.com/javase/7/docs/api/java/awt/event/KeyEvent.html) на маски клавиш клавиатуры
