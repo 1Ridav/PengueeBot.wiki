@@ -69,13 +69,13 @@ Action - объект позволяет использовать функцио
 |`getX()`|`Integer`|`Возвращает значение X`
 |`getY()`|`Integer`|`Возвращает значение Y`
 |`getName()`|`String/NULL`| `Возвращает название позиции`
+|`setName(String name)`| `self` | `Изменяет название позиции`
 |`add(Integer x, Integer y)`|`new MatrixPosition`| `Изменяет значения x и y позиции суммируя с  переданными. Возвращает ссылку на новый объект. Используется в относительных координатах`
 |`add(MatrixPosition object)`|`new MatrixPosition`|`Изменяет значения x и y позиции суммируя с  переданными из другого объекта позиции. Возвращает ссылку на новый объект. Используется в относительных координатах`
 |`sub(Integer x, Integer y)`| `new MatrixPosition` | `Изменяет значения x и y позиции вычитая   переданные. Возвращает ссылку на новый объект. Используется в относительных координатах`
 |`sub(MatrixPosition object)`| `new MatrixPosition` | `Изменяет значения x и y позиции вычитая переданные из другого объекта позиции. Возвращает ссылку на новый объект. Используется в относительных координатах`
 |`relative(Integer x, Integer y)`|`new MatrixPosition`| `То же самое, что и add(Integer x, Integer y)`
 |`relative(MatrixPosition object)`|`new MatrixPosition`|`То же самое, что и add(MatrixPosition object)`
-|`setName(String name)`| `self` | `Изменяет название позиции`
 |`equals(MatrixPosition object)`| `True/False` | `Проверяет имеют ли обе позиции те же названия и значения x и y`
 
 
